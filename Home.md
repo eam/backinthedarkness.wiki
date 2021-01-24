@@ -10,4 +10,4 @@ Back in the Darkness is a adventure and puzzle game.
 
 * [[Forest_Glade]]
 * [[Town_Square]]
-* [[_Ruins_]]
+* [[Ruins_]]
