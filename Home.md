@@ -1,6 +1,6 @@
 ## Welcome to the backinthedarkness wiki!
 
-Back in the Darkness is a adventure and puzzle game.
+Back in the Darkness is an adventure and puzzle game.
 
 ## Characters
 * [[You_]]
