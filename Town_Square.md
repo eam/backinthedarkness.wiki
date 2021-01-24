@@ -1,0 +1,1 @@
+A town with a mysterious connection to the ruins the twin folk are supurised you were able to get here and through the ruined no less.
