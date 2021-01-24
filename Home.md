@@ -4,7 +4,15 @@ Back in the Darkness is a adventure and puzzle game.
 
 ## Characters
 
+* You
+* Hooded_Figure
+
 ## Plot Arcs
+
+* Neutral_Route
+* Good_Route
+* Bad_Route
+* Secret_Route
 
 ## Rooms
 
