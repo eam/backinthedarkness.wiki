@@ -1,0 +1,1 @@
+This place again, huh? It's were your journey began and it seems that though you successfully conquered the trial it opposed, there might be a reason to go back.
