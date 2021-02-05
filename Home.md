@@ -17,4 +17,7 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Town_Square]]
 * [[Ruins_]]
 
+## Resources
+ * [Inform6 manual](https://www.inform-fiction.org/manual/DM4.pdf)
+
 
