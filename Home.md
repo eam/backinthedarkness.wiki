@@ -13,9 +13,14 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Secret_Route]]
 
 ## Rooms
+* [[Cave_Entrance]]
+* [[Cave_Room]]
 * [[Forest_Glade]]
+* [[Field_of_Flowers]]
+* [[Magma_Chamber]]
+* [[Marshes]]
 * [[Town_Square]]
-* [[Ruins_]]
+* [[Ruins]]
 
 ## Resources
  * [Inform6 manual [PDF]](https://www.inform-fiction.org/manual/DM4.pdf)
