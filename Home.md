@@ -3,7 +3,7 @@
 Back in the Darkness is an adventure and puzzle game.
 
 ## Characters
-* [[You]]
+* <Player>[[You]]
 * [[Traveling_Salesman]]
 * [[Hooded_Figure]]
 * [[Towns_People]]
