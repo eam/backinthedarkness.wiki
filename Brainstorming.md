@@ -4,4 +4,8 @@ I was trying to place a time period for the game, because while I was imagining 
 
 That could also provide the broader goal of the game: Reconstructing the timeline by placing items of interest in locations that match where they should be in time.
 
+## [[Mystic]]
+
+Multiple routes through the game: Good ending, bad ending. 
+
 ## 
