@@ -1,0 +1,1 @@
+a riddle in a shadow, under the guise of their purpose is not specified or said why they appear when you encounter them but the question is are they friend or foe??
