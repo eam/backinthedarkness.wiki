@@ -22,5 +22,12 @@ Recruitable party members, playing as different members.
 
 ## [[EmoWolf10]]
 
-## [[]]
+## [[Kevin]]
+
+Kevin is the Janitor.
+
+## [[CrazySharkLady]]
+
+## [[JamesFenix]]
+
 
