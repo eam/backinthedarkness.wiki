@@ -20,6 +20,10 @@ Back in the Darkness is an adventure and puzzle game.
 ## Quests
 * [[Speed]]
 
+## Items
+* [[Lantern]]
+* [[Machete]]
+
 ## Rooms
 * [[Cave_Entrance]]
 * [[Cave_Room]]
