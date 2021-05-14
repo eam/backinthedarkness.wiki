@@ -16,7 +16,9 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Good_Route]]
 * [[Bad_Route]]
 * [[Secret_Route]]
-* [[Seed Quest]]
+
+## Quests
+* [[Speed]]
 
 ## Rooms
 * [[Cave_Entrance]]
