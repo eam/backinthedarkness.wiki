@@ -1,3 +1,3 @@
 “The tunnel expands to a massive chasm floored with magma.”
 
-The Magma Chamber is at the opposite end of the East Cave Tunnel from the [Cave Room](https://github.com/eam/backinthedarkness/wiki/Cave_Room). There is a gap dividing the room, with a narrow bridge built across it. On the opposite side, the player finds a glimmering Artifact. However, it sits on a pressure plate, so the player must replace the Artifact with another heavy object to prevent the bridge from collapsing.
+The Magma Chamber is at the opposite end of the East Cave Tunnel from the [[Cave Room|Cave_Room]]. There is a gap dividing the room, with a narrow bridge built across it. On the opposite side, the player finds a glimmering [[Artifact]]. However, it sits on a pressure plate, so the player must replace the Artifact with another heavy object to prevent the bridge from collapsing.
