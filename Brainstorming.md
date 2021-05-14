@@ -14,7 +14,7 @@ After the choice is made to gain power and riches, the character can have an eas
 
 After the choice is made to get back home the player is lulled into a sleep. After they wake everything seems normal though as they go about their day strange things happen and they realize they didn't get sent "home"
 
-## [[]]
+## [[Gwendolyn]]
 
 Something magical.
 
@@ -22,8 +22,11 @@ Something magical.
 
 Frozen mountain.
 
-## [["J"]]
+## [["X"]]
 
-Party members, playing as different members. Recruitable.
+Recruitable party members, playing as different members.
 
-## 
+## [[EmoWolf10]]
+
+## [[]]
+
