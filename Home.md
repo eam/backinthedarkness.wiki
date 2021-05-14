@@ -18,9 +18,11 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Secret_Route]]
 
 ## Quests
+* [[Returning the Artifact|Returning_the_Artifact]]
 * [[Speed]]
 
 ## Items
+* [[Artifact]]
 * [[Lantern]]
 * [[Machete]]
 
