@@ -1,0 +1,1 @@
+The Lantern is the player’s initial source of light. The player needs to have oil in order to use the lantern. One unit of oil is consumed per room traveled while the lantern is lit.
