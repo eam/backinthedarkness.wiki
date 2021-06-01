@@ -7,6 +7,7 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Traveling_Salesman]]
 * [[Hooded_Figure]]
 * [[Towns_People]]
+* [[Chef]]
 
 ## Story
  * [[Brainstorming]]
