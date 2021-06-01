@@ -39,5 +39,6 @@ Back in the Darkness is an adventure and puzzle game.
 ## Resources
  * [Inform6 manual [PDF]](https://www.inform-fiction.org/manual/DM4.pdf
  * [Inform6 manual [html]](https://www.inform-fiction.org/manual/html/contents.html)
+ * [inform verbs](http://mirror.ifarchive.org/if-archive/infocom/compilers/inform6/library/contributions/Verbs.htm)
 
 
