@@ -8,6 +8,7 @@ Back in the Darkness is an adventure and puzzle game.
 * [[Hooded_Figure]]
 * [[Towns_People]]
 * [[Chef]]
+* [[Velociraptor]]
 
 ## Story
  * [[Brainstorming]]
